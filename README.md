@@ -1,34 +1,63 @@
-# StokWarung
+<div align="center">
+  <img src="public/logo.png" alt="Logo StokWarung" width="120" />
+  <h1>StokWarung</h1>
+  <p><strong>Kelola stok warung dengan lebih mudah dan teratur.</strong></p>
+  <p>Aplikasi sederhana untuk membantu Warung Madura mencatat produk, memantau persediaan, dan merekam penjualan.</p>
 
-Aplikasi pencatatan stok untuk Warung Madura. Data produk disimpan di browser menggunakan `localStorage`, jadi belum memerlukan backend.
+  <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white" alt="React 18" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5" />
+  <img src="https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white" alt="Vite 5" />
+</div>
 
-## Fitur
+## ✨ Fitur utama
 
-- Melihat ringkasan produk aktif, stok menipis, dan stok habis.
-- Melihat nilai persediaan berdasarkan harga modal.
-- Menambah, mengubah, dan menghapus produk.
-- Menghitung stok produk dalam pcs dan berat total persediaan dari berat per pcs.
-- Mencatat stok masuk dan keluar beserta catatan perubahan.
-- Mengelola tanggal kedaluwarsa per batch dan mengutamakan batch terdekat saat penjualan.
-- Mencatat transaksi satu produk dan mengurangi stok otomatis.
-- Mengosongkan produk dan riwayat stok untuk memulai uji coba dari nol (kategori tetap tersedia).
-- Mencari, memfilter, mengurutkan, dan mengekspor produk ke CSV.
-- Melihat notifikasi stok dan riwayat perubahan stok.
+- **Ringkasan stok** — lihat jumlah produk, stok menipis atau habis, nilai persediaan, serta berat total stok.
+- **Manajemen produk** — tambah, edit, hapus, cari, filter, urutkan, dan ekspor daftar produk ke CSV.
+- **Pencatatan stok** — catat stok masuk dan keluar beserta catatan perubahan.
+- **Penjualan** — catat transaksi per produk; jumlah stok akan diperbarui otomatis.
+- **Pemantauan kedaluwarsa** — kelola tanggal kedaluwarsa per batch. Saat penjualan, batch dengan tanggal terdekat digunakan lebih dahulu dan stok kedaluwarsa tidak dapat dijual.
+- **Riwayat dan notifikasi** — pantau perubahan stok dan peringatan stok minimum.
+- **Mode gelap** — pilih tampilan yang nyaman digunakan.
 
-## Menjalankan aplikasi
+## 🚀 Mulai menggunakan
 
-Pastikan Node.js dan npm sudah terpasang, lalu jalankan:
+### Persyaratan
+
+- [Node.js](https://nodejs.org/) dan npm
+
+### Instalasi
 
 ```sh
+git clone https://github.com/AALLWI/ManagementStokWarung.git
+cd ManagementStokWarung
 npm install
 npm run dev
 ```
 
-## Pemeriksaan
+Buka alamat lokal yang ditampilkan Vite di terminal untuk menggunakan aplikasi.
 
-```sh
-npm run lint
-npm run build
-```
+## 🧰 Perintah yang tersedia
 
-Data disimpan di browser perangkat yang digunakan. Menghapus data situs atau menggunakan browser lain tidak akan memindahkan data tersebut.
+| Perintah | Kegunaan |
+| --- | --- |
+| `npm run dev` | Menjalankan server pengembangan |
+| `npm run lint` | Memeriksa kualitas kode |
+| `npm run build` | Memeriksa tipe TypeScript dan membuat build produksi |
+| `npm run preview` | Meninjau build produksi secara lokal |
+
+## 💾 Penyimpanan data
+
+Data aplikasi disimpan di `localStorage` browser, sehingga aplikasi dapat digunakan tanpa backend. Data hanya tersedia di browser dan perangkat tempat data tersebut dibuat. Menghapus data situs atau berpindah browser dapat menghilangkan akses ke data. Ekspor CSV tersedia untuk daftar produk.
+
+## 🛠️ Teknologi
+
+- React + TypeScript
+- Vite
+- Redux Toolkit
+- Tailwind CSS
+
+---
+
+<div align="center">
+  Dibuat untuk membantu pengelolaan stok Warung Madura.
+</div>
