@@ -4,9 +4,9 @@
   <p><strong>Kelola stok warung dengan lebih mudah dan teratur.</strong></p>
   <p>Aplikasi sederhana untuk membantu Warung Madura mencatat produk, memantau persediaan, dan merekam penjualan.</p>
 
-  <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white" alt="React 18" />
-  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript 5" />
-  <img src="https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white" alt="Vite 5" />
+  <img src="lookthis/1.png" alt="Halaman Produk & Stok" width="700" />
+  <img src="lookthis/2.png" alt="Halaman Produk & Stok" width="700" />
+ <img src="lookthis/3.png" alt="Halaman Produk & Stok" width="700" />
 </div>
 
 ## ✨ Fitur utama
