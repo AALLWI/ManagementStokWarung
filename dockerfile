@@ -1,6 +1,5 @@
 FROM node:19-bullseye
 
-LABEL org.opencontainers.image.source https://github.com/Kuzma02/free-admin-dashboard
 
 WORKDIR /app
 

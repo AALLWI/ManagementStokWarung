@@ -1,10 +1,10 @@
 services:
   base:
     profiles: [none]
-    image: ghcr.io/Kuzma02/Free-Admin-Dashboard
+    image: free-admin-dashboard:local
     build: .
-    container_name: free-admin-dashboard
-    hostname: free-admin-dashboard
+    container_name: dashboard
+    hostname: dashboard
 
   standalone:
     extends: base
